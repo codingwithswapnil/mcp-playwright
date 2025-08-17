@@ -1,0 +1,1 @@
+visit https://valentinos-magic-beans.click/ to order Colombian Supreme coffee. Order in guest mode, auto fill all details. FOr card number, dont fill directly, rather put the card details sequentially. Once order is confirmed, share order id and other order details.
